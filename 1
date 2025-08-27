@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приглашение на свадьбу</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Имя & Имя</h1>
+            <p class="date">01.01.2024</p>
+        </header>
+
+        <main>
+            <section class="invitation">
+                <h2>Дорогие друзья и родные!</h2>
+                <p>Приглашаем вас разделить с нами радость особенного дня -</p>
+                <p>дня нашей свадьбы!</p>
+            </section>
+
+            <section class="details">
+                <div class="event-details">
+                    <h3>Дата и время</h3>
+                    <p>1 января 2024 года в 15:00</p>
+                </div>
+
+                <div class="location">
+                    <h3>Место проведения</h3>
+                    <p>Название ресторана</p>
+                    <p>Адрес проведения</p>
+                </div>
+            </section>
+
+            <section class="rsvp">
+                <h3>Подтвердите ваше присутствие</h3>
+                <form id="rsvpForm">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <select required>
+                        <option value="yes">Да, я приду</option>
+                        <option value="no">К сожалению, не смогу</option>
+                    </select>
+                    <button type="submit">Отправить</button>
+                </form>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
